@@ -1,0 +1,10 @@
+{
+  "Name": "Primeiro Mod",
+  "Author": "ranie",
+  "Version": "%ProjectVersion%",
+  "Description": "Mod inicial: mostra dia, hora e sorte ao apertar uma tecla.",
+  "UniqueID": "ranie.PrimeiroMod",
+  "EntryDll": "PrimeiroMod.dll",
+  "MinimumApiVersion": "4.5.0",
+  "UpdateKeys": []
+}

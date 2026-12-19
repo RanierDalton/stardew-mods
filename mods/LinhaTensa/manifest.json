@@ -1,0 +1,10 @@
+{
+  "Name": "Linha Tensa",
+  "Author": "ranie",
+  "Version": "%ProjectVersion%",
+  "Description": "Pesca com tensão de linha: gire a roda do mouse ou o analógico para recolher e dar linha.",
+  "UniqueID": "ranie.LinhaTensa",
+  "EntryDll": "LinhaTensa.dll",
+  "MinimumApiVersion": "4.5.0",
+  "UpdateKeys": []
+}
