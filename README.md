@@ -3,6 +3,7 @@
 | Mod | O que faz |
 |---|---|
 | [Linha Tensa](mods/LinhaTensa) | Troca o minigame de pesca por uma briga com tensão de linha, controlada pela roda do mouse ou pelo analógico |
+| [Fazenda 4.0](mods/Fazenda40) | Sensores, energia solar e redes de dados para a fazenda (protótipo) |
 | [Primeiro Mod](mods/PrimeiroMod) | Exemplo mínimo: F6 mostra o dia, a hora e a sorte |
 
 ## Requisitos
@@ -22,5 +23,5 @@ O build encontra a pasta do jogo sozinho e copia o mod para `Mods`. Depois, abra
 ## Organização
 
 - `mods/`: uma pasta por mod.
-- `testes/`: simulações que rodam fora do jogo.
+- `testes/`: testes e simulações que rodam fora do jogo.
 - `terceiros/` e `mods-teste*/`: clones e instalações locais, fora do Git.

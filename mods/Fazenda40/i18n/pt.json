@@ -1,0 +1,20 @@
+{
+  "item.placa.nome": "Placa de Circuito",
+  "item.placa.descricao": "A base de todo aparelho inteligente.",
+  "item.fio-energia.nome": "Fio Elétrico",
+  "item.fio-energia.descricao": "Leva energia por baixo da terra. Botão esquerdo coloca, direito retira.",
+  "item.cabo-dados.nome": "Cabo de Dados",
+  "item.cabo-dados.descricao": "Leva leituras e avisos por baixo da terra. Botão esquerdo coloca, direito retira.",
+  "item.painel.nome": "Painel de Campo",
+  "item.painel.descricao": "Gera 3 de energia no sol e 1 na chuva. À noite, nada.",
+  "item.sensor-solo.nome": "Sensor de Solo",
+  "item.sensor-solo.descricao": "Avisa pelo cabo de dados quando há planta sem água em uma área de 9x9. Gasta 1 de energia.",
+  "item.lampada.nome": "Lâmpada de Sinal",
+  "item.lampada.descricao": "Acende quando recebe um aviso pelo cabo de dados. Gasta 1 de energia.",
+  "rede.energia": "Energia: gera {{gerado}}, gasta {{gasto}}",
+  "rede.ligado": "Ligado",
+  "rede.sem-fonte": "Sem fonte de energia",
+  "rede.falta": "Falta energia: a rede caiu",
+  "rede.com-aviso": "Aviso: há planta sem água",
+  "rede.sem-aviso": "Nenhum aviso"
+}

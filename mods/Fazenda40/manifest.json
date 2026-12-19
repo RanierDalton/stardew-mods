@@ -1,0 +1,10 @@
+{
+  "Name": "Fazenda 4.0",
+  "Author": "ranie",
+  "Version": "%ProjectVersion%",
+  "Description": "Sensores, energia solar e redes de dados para a sua fazenda.",
+  "UniqueID": "ranie.Fazenda40",
+  "EntryDll": "Fazenda40.dll",
+  "MinimumApiVersion": "4.5.0",
+  "UpdateKeys": []
+}

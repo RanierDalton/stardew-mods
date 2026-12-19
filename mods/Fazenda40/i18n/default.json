@@ -1,0 +1,20 @@
+{
+  "item.placa.nome": "Circuit Board",
+  "item.placa.descricao": "The heart of every smart device.",
+  "item.fio-energia.nome": "Power Wire",
+  "item.fio-energia.descricao": "Carries power underground. Left-click to lay, right-click to remove.",
+  "item.cabo-dados.nome": "Data Cable",
+  "item.cabo-dados.descricao": "Carries readings and alerts underground. Left-click to lay, right-click to remove.",
+  "item.painel.nome": "Field Panel",
+  "item.painel.descricao": "Generates 3 power in the sun and 1 in the rain. Nothing at night.",
+  "item.sensor-solo.nome": "Soil Sensor",
+  "item.sensor-solo.descricao": "Sends an alert through the data cable when a crop in a 9x9 area needs water. Uses 1 power.",
+  "item.lampada.nome": "Signal Lamp",
+  "item.lampada.descricao": "Lights up when it gets an alert through the data cable. Uses 1 power.",
+  "rede.energia": "Power: makes {{gerado}}, uses {{gasto}}",
+  "rede.ligado": "Powered",
+  "rede.sem-fonte": "No power source",
+  "rede.falta": "Not enough power: the grid is down",
+  "rede.com-aviso": "Alert: a crop needs water",
+  "rede.sem-aviso": "No alerts"
+}

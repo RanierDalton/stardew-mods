@@ -6,5 +6,4 @@ obj/
 # clones de mods de terceiros (cada um com seu próprio repositório e licença)
 /terceiros/
 # mods instalados só para testes
-/mods-teste/
-/mods-teste-pesca/
+/mods-teste*/
